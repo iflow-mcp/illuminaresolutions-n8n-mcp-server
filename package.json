@@ -1,5 +1,5 @@
 {
-  "name": "@illuminaresolutions/n8n-mcp-server",
+  "name": "@iflow-mcp/n8n-mcp-server",
   "description": "An MCP server that provides access to n8n workflows, executions, credentials, and more through the Model Context Protocol",
   "version": "1.0.0",
   "type": "module",
